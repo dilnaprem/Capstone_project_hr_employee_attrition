@@ -6,6 +6,7 @@
 This capstone project focuses on analyzing employee attrition using Python. The main objective is to understand employee data, identify patterns related to employees leaving the organization, and provide useful insights that may help improve employee retention.
 
 The project was completed using Python in Google Colab.
+
 https://colab.research.google.com/drive/1zvGDNG34MpqryBitLtjHTe-ZDQAHwucY?usp=sharing
 
 ## 2. Project Objectives
