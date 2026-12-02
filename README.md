@@ -97,16 +97,8 @@ The visualizations included:
 - Heatmaps
 - Comparative Charts
 
-### Step 5: Statistical Analysis
 
-Applied statistical methods to understand relationships and differences in employee data.
-
-- Chi-Square Test
-- Independent T-Test
-
-A p-value below 0.05 was considered statistically significant.
-
-### Step 6: Insights and Recommendations
+### Step 5: Insights and Recommendations
 
 Identified important patterns from the analysis and provided recommendations to improve employee engagement and retention.
 
